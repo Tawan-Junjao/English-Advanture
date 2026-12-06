@@ -1,0 +1,6 @@
+English Adventure V8.2.5
+Replace all 138 LJSpeech MP3s with the owner-approved slower pace, online and offline.
+Retain the exact approved preview clips for A, I, L, cat, apple, school, kitchen and umbrella.
+Increment asset and service-worker cache version; indicate slower pacing in the UI.
+Preserve all 109 word records, audio routing, spelling gaps, progress keys and game behavior.
+Keep V8.2.4 and all earlier published folders unchanged. No Arcade/V11 code.

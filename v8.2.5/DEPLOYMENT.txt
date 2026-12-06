@@ -1,0 +1,7 @@
+English Adventure V8.2.5
+Published with owner approval on 2026-12-06.
+Base: V8.2.2 handoff; 109 original words, 138 slower LJSpeech MP3 files, primary online and offline.
+Validation: 42 browser regression cases and 10 service-worker cases passed.
+Deployment path: /English-Advanture/v8.2.5/
+Existing root files and previous versions are preserved. No Arcade/V11 code imported.
+Physical iPhone/iPad Safari and Home Screen checks remain for the owner.

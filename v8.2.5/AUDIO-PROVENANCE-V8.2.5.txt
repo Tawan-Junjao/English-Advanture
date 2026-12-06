@@ -1,0 +1,29 @@
+English Adventure V8.2.5 — audio provenance
+
+138 LJSpeech MP3 files: 109 words, 26 letter names and 3 feedback phrases
+Voice: Piper en_US-ljspeech-high, pinned model release v1.0.0.
+Dataset: LJSpeech, United States English, one female speaker.
+The voice's MODEL_CARD describes the dataset license as public domain.
+Source model card:
+https://huggingface.co/rhasspy/piper-voices/blob/v1.0.0/en/en_US/ljspeech/high/MODEL_CARD
+Dataset source:
+https://keithito.com/LJ-Speech-Dataset/
+
+Build settings (tools are not shipped in the game)
+- Piper Windows amd64, release 2023.11.14-2:
+  https://github.com/rhasspy/piper/releases/tag/2023.11.14-2
+- Original model config with en-us phonemizer for words.
+- Explicit letter-name phonemes for all A-Z (Z=zee), including:
+  A: U+02C8 e U+026A; I: U+02C8 a U+026A; L: U+02C8 U+025B l.
+- Per-file length_scale; noise_scale 0.5; sentence_silence 0.15.
+- Target speech duration is 1.22x V8.2.4, accepted range 1.12x-1.30x after subtracting the unchanged 0.15-second tail.
+- Re-synthesis uses the same model and phonemes, without pitch-changing playback-rate shifts.
+- lamejs 1.2.1 build-time MP3 encoder, 96 kbps, mono, 22050 Hz.
+  https://www.npmjs.com/package/lamejs/v/1.2.1
+  Its library license is LGPL-3.0; the encoder code is not included in the game ZIP.
+- User approved the LJSpeech sample before generation.
+
+All 138 MP3s use the same approved LJSpeech model.
+8 user-approved slower preview files are reused byte-for-byte.
+The other 130 files are newly generated at matching slower pacing.
+Full SHA-256 and letter-phoneme manifests are included in the separate test evidence JSON.

@@ -1,0 +1,6 @@
+V8.2.4 — 2026-12-06
+- Complete approved Piper LJSpeech US voice pack: 109 words + A-Z + 3 feedback phrases.
+- Prefer LJSpeech MP3 on every request, both online and offline, before recordings/system speech.
+- Clearly show LJSpeech as primary and label device voice/rate as fallback settings.
+- Preserve cancellation, failed-audio fallback, recordings, vocabulary, progress and V8.2.3 fixes.
+- Bump game/manifest/assets/service-worker cache version to 8.2.4.

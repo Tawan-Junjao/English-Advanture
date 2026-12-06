@@ -1,0 +1,27 @@
+English Adventure V8.2.3 — audio provenance
+
+58 generated/replaced MP3 files
+Voice: Piper en_US-ljspeech-high, pinned model release v1.0.0.
+Dataset: LJSpeech, United States English, one female speaker.
+The voice's MODEL_CARD describes the dataset license as public domain.
+Source model card:
+https://huggingface.co/rhasspy/piper-voices/blob/v1.0.0/en/en_US/ljspeech/high/MODEL_CARD
+Dataset source:
+https://keithito.com/LJ-Speech-Dataset/
+
+Build settings (tools are not shipped in the game)
+- Piper Windows amd64, release 2023.11.14-2:
+  https://github.com/rhasspy/piper/releases/tag/2023.11.14-2
+- Original model config with en-us phonemizer for words.
+- Explicit phonemes for the three letter names:
+  A: U+02C8 e U+026A; I: U+02C8 a U+026A; L: U+02C8 U+025B l.
+- length_scale 1.08; noise_scale 0.5; sentence_silence 0.15.
+- lamejs 1.2.1 build-time MP3 encoder, 96 kbps, mono, 22050 Hz.
+  https://www.npmjs.com/package/lamejs/v/1.2.1
+  Its library license is LGPL-3.0; the encoder code is not included in the game ZIP.
+- User approved the LJSpeech sample before generation.
+
+The new output covers 55 missing words and letters A/I/L only.
+The other 80 MP3s are byte-for-byte originals supplied in V8.2.2.
+This note does not assign a new license or assert an unverified source for those older files.
+Full generated-file SHA-256 manifest is included in the separate test evidence JSON.

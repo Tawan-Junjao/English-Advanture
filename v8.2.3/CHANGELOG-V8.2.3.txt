@@ -1,0 +1,28 @@
+V8.2.3 — 2026-12-06 — local review build
+Base: V8.2.2, 109 original vocabulary entries unchanged.
+
+Gameplay
+- Separate listening from answer submission in readspell.
+- Reveal the target and its Thai reading only after a correct spelling/listening answer.
+- Repeated-letter spelling, wrong-answer retry, lesson spelling dispatch and score locks.
+- Match letter-page audio to the actual selected question.
+- Cancel old round callbacks; resume accepted questions after hidden/visible transitions.
+- Remove stale memory targets, record matched/mismatched pairs, settle interrupted flips.
+- Require whole-word speech recognition and reject stale microphone results.
+
+Audio and storage
+- Cancellable speech/file/timing sessions, bounded failures, recorded/speech/MP3 fallback.
+- 55 missing word MP3s and replacement A/I/L files using user-approved LJSpeech voice.
+- Guard unavailable SpeechSynthesis; refresh voice settings and preserve chosen rate.
+- Implement recording store and atomic validated version-1 audio imports.
+- Stop/discard active recordings on navigation; release late microphone streams.
+- Preserve valid V8 progress and retain damaged original data for recovery/export.
+
+PWA and layout
+- Precache 146 actual URLs, including all 138 versioned MP3 files.
+- Scope cache names and cleanup; preserve unrelated apps and other V8 paths.
+- Ask through an in-game update button before activating a waiting worker.
+- Align version labels, manifest start URL and cache at 8.2.3; A–Z labels.
+- Wrap narrow-screen letter grids, parent rows and long spelling words.
+
+No runtime dependency added. No Arcade/V9/V11 code imported. No remote writes/deployment.
